@@ -87,6 +87,9 @@ void solution4()
   }
   cout << ans;
 }
+
+/*****子段至多k个：维护一个记录pre[i]最小值的单调队列，每次在i到i-k范围内寻找最小pre[i]即可 */
+
 int main()
 {
   ios::sync_with_stdio(false);
